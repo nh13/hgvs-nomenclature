@@ -43,4 +43,5 @@ bin/pull-syntax -c -f docs/syntax.yaml rna.inv
 
 !!! note "On the [old nomenclature website](http://www.HGVS.org/mutnomen/examplesRNA.html) (bottom), you had the example <code class="invalid">r.124_500delinsoAB053210.2:r.1289-365_1289-73</code>, i.e. the "o" indicating the inserted sequence `AB053210.2:r.1289-365_1289-73` was from the opposite transcriptional strand. Is the "o" still used?"
 
-    No, the "o" is not used, the insertion is in an inverted orientation, so "inv" should be used; <code class="invalid">r.124_500delins[AB053210.2:r.1289-365_1289-73inv]</code>.
+    No, the "o" is not used, the insertion is in an inverted orientation, so "inv" should be used; <code class="invalid">r.124_500delins[AB053210.2:r.1289-365_1289-73inv]</code>.<br>
+    **NOTE**: this description is still marked invalid because the inserted sequence uses intronic positions with an `r.` prefix; see [proposal SVD-WG011](../../consultation/SVD-WG011.md).
