@@ -57,7 +57,7 @@ bin/pull-syntax -f docs/syntax.yaml dna.dup
     - exon/exon
         - **`NC_000023.11(NM_004006.2):c.3921dup`**<br>
           the duplication of the `T` nucleotide at the exon/exon border in the sequence `..GA`<code class="del">T</code>`gta..//..cagTCA..` changing to `..GA`<code class="ins">TT</code>`gta..//..cagTCA..`.<br>
-          **NOTE**: according to an exception to the 3'rule, the variant (`NC_000023.11:g.32441180dup`) is **not described** as `c.3922dup` since this would shift the position of the variant to the next exon (`c.3922` linking to `g.32441180`) (see [exception in Numbering](../../background/numbering.md#DNAc) and see [Q&A](deletion.md#6del)).
+          **NOTE**: according to an exception to the 3'rule, the variant (`NC_000023.11:g.32441180dup`) is **not described** as `c.3922dup` since this would shift the position of the variant to the next exon (`c.3922` linking to `g.32438390`) (see [exception in Numbering](../../background/numbering.md#DNAc) and see [Q&A](deletion.md#6del)).
 
     - exon/intron
         - **`NC_000023.11(NM_004006.2):c.1704+1dup`**<br>
