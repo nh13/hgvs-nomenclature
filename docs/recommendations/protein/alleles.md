@@ -58,7 +58,7 @@ For more examples, see [DNA alleles](../DNA/alleles.md).
 - **`NP_003997.1:p.[Ser68Arg];[Ser68=]`**<br>
   one protein allele contains a variant, `p.Ser68Arg`, the other allele contains at this position the reference sequence, `Ser68=` (is **wild-type**).<br>
   **NOTE**: the description `p.[Ser68Arg];[=]`, containing `p.Ser68Arg` and `p.=`, is different since it indicates the entire protein reference sequence was analysed and the only variant identified was `p.Ser68Arg` (on one allele).<br>
-  **NOTE**: for other variant types, the format is `p.[Ser68del];[Ser68=]`, `p.[Ser68_Arg70dup];[Ser68_Arg70=]`, `p.[Ser68_Ala74insSerGln];[Ser68_Ala74=]`, etc.
+  **NOTE**: for other variant types, the format is `p.[Ser68del];[Ser68=]`, `p.[Ser68_Arg70dup];[Ser68_Arg70=]`, etc.
   For more examples, see [Proposal SVD-WG001](../../consultation/SVD-WG001.md).
 
 #### allele unknown
