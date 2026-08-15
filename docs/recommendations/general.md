@@ -36,6 +36,14 @@ Make sure you have also seen the [Basics](../background/basics.md), explaining t
       To apply the current rule one needs to know whether the two variants are in a coding sequence and affecting one amino acid.
       Recommendations should be general.
       The new recommendation will be: **two variants separated by less than two nucleotides should be described as a "delins"**.
+    - **NOTE**: this recommendation is stated over *variants* — how many there are, and how many
+      nucleotides lie between them — but a difference between a reference and an observed sequence
+      can often be decomposed into variants in more than one way, and these recommendations do not
+      say which decomposition to use. Different decompositions give different answers here.
+      Where the individual variants are known, because they were reported or occur individually,
+      the description follows them (see [Deletion-insertion](DNA/delins.md)). Where a description
+      is instead derived from the reference and observed sequences alone, the "delins" format is
+      recommended (see the same page).
 
 - **3'rule**: for all descriptions, the most 3' position possible of the reference sequence is arbitrarily assigned to have been changed.
     - the 3'rule also applies for changes in single residue stretches and tandem repeats (nucleotide or amino acid).
